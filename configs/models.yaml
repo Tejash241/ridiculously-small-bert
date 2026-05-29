@@ -1,0 +1,8 @@
+# Pretrained teacher / student checkpoints for distillation experiments.
+models:
+  bert-base-uncased:
+    hub_id: bert-base-uncased
+    role: teacher  # or student once you define small architectures
+  bert-large-uncased:
+    hub_id: bert-large-uncased
+    role: teacher

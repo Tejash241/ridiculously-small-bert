@@ -1,0 +1,39 @@
+# GLUE task metadata for benchmarking (extend as you add tasks).
+tasks:
+  cola:
+    num_labels: 2
+    metric: matthews_correlation
+    sentence_pair: false
+  sst2:
+    num_labels: 2
+    metric: accuracy
+    sentence_pair: false
+  mrpc:
+    num_labels: 2
+    metric: f1
+    sentence_pair: true
+  qqp:
+    num_labels: 2
+    metric: f1
+    sentence_pair: true
+  stsb:
+    num_labels: 1
+    metric: pearson_spearman
+    regression: true
+    sentence_pair: true
+  mnli:
+    num_labels: 3  # entailment / neutral / contradiction
+    metric: accuracy
+    sentence_pair: true
+  qnli:
+    num_labels: 2
+    metric: accuracy
+    sentence_pair: true
+  rte:
+    num_labels: 2
+    metric: accuracy
+    sentence_pair: true
+  wnli:
+    num_labels: 2
+    metric: accuracy
+    sentence_pair: true
