@@ -33,6 +33,9 @@ dev = [
 rsb-download-models = "rsb.cli.download_models:main"
 rsb-benchmark-glue = "rsb.cli.benchmark_glue:main"
 rsb-benchmark-performance = "rsb.cli.benchmark_performance:main"
+rsb-inspect-model = "rsb.cli.inspect_model:main"
+rsb-train-distill = "rsb.cli.train_distill:main"
+rsb-verify-weights = "rsb.cli.verify_weights:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
